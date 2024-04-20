@@ -1,7 +1,9 @@
 import unittest
 from datetime import datetime, timedelta
-from countf.countdown import calculate_remaining_time
+from counts.countdown import calculate_remaining_time
 
+import utils.transport
+import utils.session
 class TestCountdown(unittest.TestCase):
     def test_remaining_time_future(self):
         end_date = datetime.now() + timedelta(days=7)  # End date 7 days from now
